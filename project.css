@@ -1,0 +1,141 @@
+
+.maincard{
+     width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+
+.card{
+    margin: 27px;
+    background-color: white;
+    width: 40rem;
+    height: 27rem;
+    padding: 20px;
+    border: 1px solid black;
+    border-color: gray;
+    border-radius: 10px;
+    z-index: 1;
+    transition: all 0.5s ease-in-out;
+}
+h2{
+    display: inline;
+    color: gray;
+}
+.dollars{
+    margin-bottom: auto;
+    background-color: white;
+    height: 2rem;
+    width: 30rem;
+    font-size: 30px;
+    font-weight: 900;
+    font-family: sans-serif, Helvetica, sans-serif;
+}
+ul{
+    list-style-type: none;
+    padding: 40px;
+    color: gray;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    
+}
+p{
+    color: gray;
+    font-weight: bold;
+}
+h3{
+    color: royalblue
+}
+.text{
+    font-size: smaller;
+    font-weight: 200;
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+}
+button{
+    width: 20rem;
+    height: 50px;
+    margin-top: 0px;
+    color: royalblue;
+    font-family: Arial, Helvetica, sans-serif;
+    
+   
+}
+
+.topcard{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    
+    
+
+
+}
+.subcard{
+    margin: auto;
+    background-color: rgb(1, 1, 40);
+    width: 25rem;
+    height: 30rem;
+    padding: 20px;
+    border: 1px solid black;
+    border-color: gray;
+    border-radius: 15px;
+    position: absolute;
+    top: 0;
+    right: 10%;
+    z-index: 2;
+   
+   
+}
+.secondbutton{
+    background-color: royalblue;
+    width: 90%;
+    height: 45px;
+    margin-top: 0px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    border-color: royalblue;
+    border-radius: 7px;
+    
+    
+
+}
+span{
+    color: white;
+    font-size: xxx-large;
+    font-weight: 900;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+.fa-solid.fa-check{
+    color: royalblue;
+}
+.card:hover{
+    z-index: 5;
+}
+@media(width <= 700px){
+    .subcard{
+    position: relative;
+    top: 0;
+    right: 0;
+    margin-top: 20px;
+    z-index: 1;
+    }
+    .card{
+        width: 100%;
+        height: 100%;
+        
+        
+
+    }
+   
+}

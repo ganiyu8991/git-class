@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip-Card</title>
+    <link rel="stylesheet" href="flipcard.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="card-container">
+        <div class="card">
+            <div class="card-front"><h2>Front side</h2></div>
+            <div class="card-back"><h2>Back side</h2></div>
+        </div>
+
+    </div> 
+    <h2 class="text-red-700 text-3XL md:text-black lg:text-blue-700 font-bold ">welcome to Tailwind-css class.</h2>
+    <p class="text-red-500">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Velit dolores iure doloribus magnam quia, ad sequi autem aspernatur fugiat exercitationem eum mollitia tenetur assumenda at voluptas nesciunt enim, itaque ipsum!</p>
+
+       <!-- First method with background-image -->
+    <section class="backgroud-display">
+        <div class="overlay">
+            <p class="mt-[4rem] mb-[10rem]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse ut molestias doloribus maxime iure fuga, ducimus voluptate blanditiis repudiandae incidunt quo eos, eius optio voluptates id doloremque corrupti facilis nihil veritatis qui placeat omnis amet libero voluptas. Optio veniam tempore rerum eligendi eum hic saepe doloribus provident quam recusandae reiciendis possimus harum, molestias delectus dolorem, qui maiores asperiores expedita. Voluptas sunt possimus officiis itaque. Numquam ut harum id perferendis ad placeat ea sed voluptate quia autem rerum laudantium consequatur magni vero neque, dicta architecto molestiae totam quae repellendus excepturi ipsam. Aliquid quasi laboriosam eius ea mollitia quaerat similique assumenda incidunt?</p>
+        </div>
+    </section>
+
+
+    <!-- Second method with normal image (position relative with absolute) -->
+    <section>
+        <div class="image-holder">
+            <img src="https://foto-c.com/assets/banner-BARWlzs9.png" alt="image">
+            <div class="content">
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Est a blanditiis vero repudiandae ratione alias tenetur corrupti consequuntur quae dolor.</p>
+            </div>
+        </div>
+
+    </section>
+</body>
+<script src="/logic.js"></script>
+</html>
